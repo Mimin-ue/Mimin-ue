@@ -62,11 +62,18 @@ Full-stack web platform for a sports center in Angol, Chile, featuring an admini
 
 ## 📈 Contribution activity
 
+## 🐍 My contributions
+
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Mimin-ue&bg_color=0d1117&color=bc8cff&line=58a6ff&point=bc8cff&area=true&hide_border=true"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mimin-ue/Mimin-ue/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mimin-ue/Mimin-ue/output/github-snake.svg"/>
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Mimin-ue/Mimin-ue/output/github-snake-dark.svg" width="100%"/>
+</picture>
 
 </div>
+
 
 ---
 
